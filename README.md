@@ -1,4 +1,4 @@
-# Bộ nhân mul16 – Nguyen Ngoc Thien Nhat - 77482403194
+# Lab 3 - Nguyen Ngoc Thien Nhat - 77482403194 - repo bo nhan
 
 Repo `lab3-<MSSV>`: Lab 3, sau đó dùng tiếp cho các lab bộ nhân. Đặc tả: `doc/dac-ta.md`.
 
